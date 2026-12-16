@@ -1,7 +1,7 @@
 ---
 title: What does it mean to not have a self?
 tags: ["Consciousness", "Self", "Realization"]
-date: 2026-08-12
+date: 2026-12-16
 featured: true
 excerpt: I think I finnally understand what it means to not have a self. Imagine if somehow we are able to create a perfect clone of ourselves. 
 ---
